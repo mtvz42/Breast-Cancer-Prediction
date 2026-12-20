@@ -27,7 +27,7 @@ Results on the test set (171 tumours, 30% of the data, stratified split). Class 
 | Random Forest | 95.9% | 100.0% | 89.1% | 0.942 | 7 | 0 |
 | Extra Trees | 96.5% | 100.0% | 90.6% | 0.951 | 6 | 0 |
 
-The accuracy in this table is computed from the confusion matrices. In the notebook and in the report, the value labelled "test set accuracy" is the F1 score of class 1, because `GridSearchCV.score()` uses the scoring metric of the search (`scoring="f1"`).
+The accuracy in this table is computed from the confusion matrices. In the notebook, the value labelled "test set accuracy" is the F1 score of class 1, because `GridSearchCV.score()` uses the scoring metric of the search (`scoring="f1"`).
 
 The best model is the **SVM** with a linear kernel (ROC AUC 0.998): no benign tumour classified as malignant and 3 malignant tumours out of 64 classified as benign. The tree-based models miss more malignant tumours. According to the permutation feature importance, the most relevant features for the SVM are `symmetry_worst`, `texture_worst`, `smoothness_worst` and `concavity_worst`.
 
