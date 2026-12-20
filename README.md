@@ -14,6 +14,10 @@ The tested algorithms are:
 
 After an initial Exploratory Data Analysis, the models are trained and saved as pickle files. Once performance has been assessed, the predicted data from the best model is analyzed.
 
+## License
+
+The code is released under the [MIT License](LICENSE). The dataset is not covered by this license: see its source on Kaggle for its terms.
+
 ---
 
 *This notebook is part of the Coursera IBM Machine Learning Professional Certificate program.*
